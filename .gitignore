@@ -1,0 +1,45 @@
+# ==============================================================
+#  docker-env — Stack de desarrollo portable (SoftSisPro By JGBS)
+#  Solo se versiona el ENTORNO (docker-compose, Dockerfiles, nginx, php.ini).
+#  La data de MySQL y el código de los proyectos se IGNORAN.
+# ==============================================================
+
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ---- Data viva de MySQL (~1.7GB + certificados y llaves privadas) ----
+#  NUNCA versionar: son datos binarios y secretos. Docker la recrea al levantar.
+/mysql/
+
+# ---- Proyectos: cada uno vive en su propio repositorio ----
+#  Se conserva la carpeta vacía mediante php/src/.gitkeep
+/php/src/*
+!/php/src/.gitkeep
+
+# ---- Nginx: solo se versionan las plantillas ----
+#  Los vhosts reales de cada proyecto (conf.d/*.conf) se ignoran.
+#  Las plantillas por tipo viven en nginx/conf.d/templates/ (Nginx no las carga).
+/nginx/conf.d/*.conf
+
+# ---- Variables de entorno y secretos ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Logs y temporales ----
+*.log
+logs/
+tmp/
+
+# ---- Editores / IDE ----
+.idea/
+.vscode/
+*.swp
+*~

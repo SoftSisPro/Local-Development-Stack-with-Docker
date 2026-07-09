@@ -1,0 +1,96 @@
+services:
+  nginx:
+    image: nginx:alpine
+    container_name: nginx_dev
+    restart: always
+    ports:
+      - "80:80"
+    volumes:
+      - ./php/src:/var/www/html
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/conf.d:/etc/nginx/conf.d
+    depends_on:
+      - php
+      - php56
+    networks:
+      dev_network:
+        aliases:
+          - soft_celusmart_erp.test
+          - celusmart-client.test
+          - aifirst.test
+          - creditcontrol.test
+          - demosynel.test
+          - metalteam.test
+          - hicelulares.test
+          - recomodo.test
+          - resource-img-server.test
+          - sms-lite-api.test
+          - soft_supportlab2_erp.test
+          - technomax.test
+          - wicho_erp.test
+          - celusmart-barranca-erp.test
+          - inofficesas.test
+          - management-crcontrol.test
+          - resource-default.test
+          - resource-backup.test
+          - resource-smp.test
+          - soft-larokola.test
+          - resource-contracts.test
+          - recomodo-piedecuesta.test
+          - bestpricecolombia.test
+          - mobile-signal-blocker.test
+  php:
+    build: ./php
+    container_name: php_dev
+    restart: always
+    volumes:
+      - ./php/src:/var/www/html
+      - ./php/php.ini:/usr/local/etc/php/conf.d/custom.ini
+    networks:
+      - dev_network
+
+  php56:
+    build: ./php56
+    container_name: php56_dev
+    restart: always
+    volumes:
+      - ./php/src:/var/www/html
+    networks:
+      - dev_network
+
+  mysql:
+    image: mysql:5.7
+    container_name: mysql_dev
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: dev
+      MYSQL_USER: devuser
+      MYSQL_PASSWORD: secret
+    command:
+      - --lower_case_table_names=1
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql:/var/lib/mysql
+    networks:
+      - dev_network
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: phpmyadmin_dev
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      MYSQL_ROOT_PASSWORD: root
+    depends_on:
+      - mysql
+    networks:
+      - dev_network
+
+networks:
+  dev_network:
+    driver: bridge
