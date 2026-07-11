@@ -1,0 +1,91 @@
+[
+    {
+        "title": "phpMyAdmin - Bases de Datos",
+        "url": "http://localhost:8080/index.php"
+    },
+    {
+        "title": "GitHub SoftSisPro-SaaS",
+        "url": "https://github.com/SoftSisPro-SaaS"
+    },
+    {
+        "title": "Font Awesome - Iconos",
+        "url": "https://fontawesome.com/v5/search?ic=free-collection"
+    },
+    {
+        "title": "Laravel Daily",
+        "url": "https://laraveldaily.com/"
+    },
+    {
+        "title": "Filament PHP - Documentation V3",
+        "url": "https://filamentphp.com/docs/3.x/panels/installation"
+    },
+    {
+        "title": "Filament PHP - Plugins V3",
+        "url": "https://filamentphp.com/plugins?version=3"
+    },
+    {
+        "title": "Filament PHP - Icon Heroicons",
+        "url": "https://heroicons.com/outline"
+    },
+    {
+        "title": "Filament PHP - Examples V3",
+        "url": "https://filamentexamples.com/projects?activeTab=Filament+3"
+    },
+    {
+        "title": "Filament PHP - Demo Platforms",
+        "url": "https://github.com/filamentphp/demo"
+    },
+    {
+        "title": "Bagisto - Open Source E-commerce",
+        "url": "https://docs.bagisto.com/"
+    },
+    {
+        "title": "Bootstrap 4.6 Documentation",
+        "url": "https://getbootstrap.com/docs/4.6/getting-started/introduction/"
+    },
+    {
+        "title": "Bootbox.js Documentation",
+        "url": "https://bootboxjs.com/v5.x/"
+    },
+    {
+        "title": "jQuery Documentation",
+        "url": "https://api.jquery.com/"
+    },
+    {
+        "title": "DataTables Documentation",
+        "url": "https://datatables.net/manual/index"
+    },
+    {
+        "title": "Select2 Documentation",
+        "url": "https://select2.org/getting-started/basic-usage"
+    },
+    {
+        "title": "The PHP Package Repository - Packagist",
+        "url": "https://packagist.org/"
+    },
+    {
+        "title": "Bootstrap Admin Template - AdminLTE",
+        "url": "https://adminlte.io/themes/v3/"
+    },
+    {
+        "title": "Generate Hash Online - SHA256",
+        "url": "https://onlinehashtools.com/generate-random-sha256-hash"
+    },
+    {
+        "title": "Random Key Generator - RandomKeygen",
+        "url": "https://randomkeygen.com/"
+    },
+    {
+        "title": "Shields.io - Badges para GitHub",
+        "url": "https://shields.io/"
+    },
+    { 
+        "title": "Resource CDN SoftSisPro-SaaS",
+        "url": "https://cdn.hostsoftsispro.com/"
+    },
+    {
+        "title": "MCP Market - Minecraft Marketplace",
+        "url": "https://mcpmarket.com/"
+    }
+
+]

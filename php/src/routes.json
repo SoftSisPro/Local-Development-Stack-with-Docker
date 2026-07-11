@@ -1,0 +1,127 @@
+[
+    {
+        "title": "Demo SYNEL ERP",
+        "url": "http://demosynel.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "HICelulares ERP",
+        "url": "http://hicelulares.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Resource Image Server",
+        "url": "http://resource-img-server.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "SMS Lite API",
+        "url": "http://sms-lite-api.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Celusmart ERP",
+        "url": "http://soft_celusmart_erp.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "SupportLab2 ERP",
+        "url": "http://soft_supportlab2_erp.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Technomax ERP",
+        "url": "http://technomax.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Credit Control",
+        "url": "http://creditcontrol.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Management Credit Control",
+        "url": "http://management-crcontrol.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Wicho ERP",
+        "url": "http://wicho_erp.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "AI First Financial",
+        "url": "http://aifirst.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Recomodo Page",
+        "url": "http://recomodo.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Recomodo Piedecuesta",
+        "url": "http://recomodo-piedecuesta.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Best Price Colombia",
+        "url": "http://bestpricecolombia.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Metalteam ERP",
+        "url": "http://metalteam.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Celusmart Client",
+        "url": "http://celusmart-client.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Celusmart Barranca ERP",
+        "url": "http://celusmart-barranca-erp.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Cobrador App v2",
+        "url": "http://cobradorapp.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "InOffice SAS ERP",
+        "url": "http://inofficesas.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Resource Default",
+        "url": "http://resource-default.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Resource Backup",
+        "url": "http://resource-backup.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Resource SMP",
+        "url": "http://resource-smp.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "La Rokola ERP [PHP 5.6]",
+        "url": "http://larokola.test",
+        "relevance": "complete"
+    },
+    {
+        "title": "Resource Contrats",
+        "url": "http://resource-contracts.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Mobile Signal Blocker",
+        "url": "http://mobile-signal-blocker.test",
+        "relevance": "en_curso"
+    }
+]

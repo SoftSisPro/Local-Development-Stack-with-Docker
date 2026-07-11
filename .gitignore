@@ -18,8 +18,12 @@
 
 # ---- Proyectos: cada uno vive en su propio repositorio ----
 #  Se conserva la carpeta vacía mediante php/src/.gitkeep
+#  y los archivos raíz del router (index.php + sus JSON de config).
 /php/src/*
 !/php/src/.gitkeep
+!/php/src/index.php
+!/php/src/resource.json
+!/php/src/routes.json
 
 # ---- Nginx: solo se versionan las plantillas ----
 #  Los vhosts reales de cada proyecto (conf.d/*.conf) se ignoran.
