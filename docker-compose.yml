@@ -36,9 +36,11 @@ services:
           - resource-smp.test
           - soft-larokola.test
           - resource-contracts.test
-          - recomodo-piedecuesta.test
+          - cuoti-page.test
           - bestpricecolombia.test
           - mobile-signal-blocker.test
+          - technolock.test
+          - soft_celusmart_cartera.test
   php:
     build: ./php
     container_name: php_dev

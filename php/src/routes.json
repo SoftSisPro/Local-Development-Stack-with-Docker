@@ -22,7 +22,12 @@
     {
         "title": "Celusmart ERP",
         "url": "http://soft_celusmart_erp.test",
-        "relevance": "complete"
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Celusmart Cartera",
+        "url": "http://soft_celusmart_cartera.test",
+        "relevance": "en_curso"
     },
     {
         "title": "SupportLab2 ERP",
@@ -60,8 +65,8 @@
         "relevance": "complete"
     },
     {
-        "title": "Recomodo Piedecuesta",
-        "url": "http://recomodo-piedecuesta.test",
+        "title": "Cuoti - Celulares a Crédito",
+        "url": "http://cuoti-page.test",
         "relevance": "en_curso"
     },
     {
@@ -77,7 +82,7 @@
     {
         "title": "Celusmart Client",
         "url": "http://celusmart-client.test",
-        "relevance": "complete"
+        "relevance": "en_curso"
     },
     {
         "title": "Celusmart Barranca ERP",
@@ -122,6 +127,11 @@
     {
         "title": "Mobile Signal Blocker",
         "url": "http://mobile-signal-blocker.test",
+        "relevance": "en_curso"
+    },
+    {
+        "title": "Technolock",
+        "url": "http://technolock.test",
         "relevance": "en_curso"
     }
 ]

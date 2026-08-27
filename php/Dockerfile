@@ -3,9 +3,9 @@ FROM php:8.4-fpm
 RUN apt-get update && apt-get install -y \
     git curl zip unzip nano \
     libpng-dev libonig-dev libxml2-dev libzip-dev libicu-dev \
-    libjpeg62-turbo-dev libwebp-dev \
+    libjpeg62-turbo-dev libwebp-dev libfreetype6-dev \
     && docker-php-ext-configure intl \
-    && docker-php-ext-configure gd --with-jpeg --with-webp \
+    && docker-php-ext-configure gd --with-jpeg --with-webp --with-freetype \
     && docker-php-ext-install pdo_mysql mysqli mbstring exif pcntl bcmath gd zip intl calendar \
     && docker-php-ext-enable opcache \
     && rm -rf /var/lib/apt/lists/*
